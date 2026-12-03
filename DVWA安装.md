@@ -35,6 +35,7 @@
 - <img src="./images/image-20261202211347788.png" alt="image-20261202211347788" style="zoom: 50%;" />
 - Apache
 - MySQL 端口默认 80、3306，看端口：Apache 默认 80，MySQL 默认 3306；如果 80 被占用，可以在 Apache 的 config 里修改 httpd.conf 改端口
+- 
 
 ## 二、放入 DVWA 源码
 
@@ -45,7 +46,7 @@
 
 <img src="./images/image-20261202211919153.png" alt="image-20261202211919153" style="zoom: 50%;" />
 
-<img src="C:\Users\Administrator\AppData\Roaming\Typora\typora-user-images\image-20261202211944810.png" alt="image-20261202211944810" style="zoom:50%;" />
+<img src="./images/image-20261202211944810.png" alt="image-20261202211944810" style="zoom:50%;" />
 
 <img src="./images/image-20261202211949767.png" alt="image-20261202211949767" style="zoom:50%;" />
 
@@ -65,7 +66,7 @@
 
 找到下面这一段，修改数据库信息：
 
-![image-20261202221937219](./images/\image-20261202221937219.png)
+![image-20261202221937219](./images/image-20261202221937219.png)
 
 ```
 $_DVWA[ 'db_server' ]   = getenv('DB_SERVER') ?: '127.0.0.1';
