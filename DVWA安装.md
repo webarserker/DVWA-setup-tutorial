@@ -15,6 +15,8 @@
 虚拟机：VMware17Pro
 
 > 注意：DVWA对PHP版本有要求，推荐选择 PHP 5.6 版本，高版本PHP会出现大量报错！
+>
+> 老版 DVWA 1.0.x 配 PHP 5.6；新版 DVWA 已支持 PHP 7.4/8.x，按你下载的 DVWA 版本选对应 XAMPP
 
 ## 一、下载XAMPP（phpStudy）
 
@@ -52,7 +54,9 @@
 
 > 注意：不要多层嵌套，不能是 `htdocs\DVWA\DVWA`
 
-## 方案一：使用 root 账号（XAMPP 默认 root 无密码）
+## 三、配置数据库（方案一 root / 方案二 独立用户）
+
+#### 方案一：使用 root 账号（XAMPP 默认 root 无密码）
 
 进入目录：`C:\xampp\htdocs\DVWA\config`
 
@@ -78,26 +82,14 @@ $_DVWA[ 'db_port' ]     = getenv('DB_PORT') ?: '3306';
 
 👉 XAMPP 里 MySQL 默认账号 root，**默认密码是空！** 不要填 root，这里留空，这是 XAMPP 最容易踩的坑！
 
-## 四、创建 dvwa 数据库
-
-1. XAMPP 控制面板，点 MySQL 旁边的 `Admin`，会自动打开 phpMyAdmin
-
-   <img src="./images/image-20261202213449363.png" alt="image-20261202213449363" style="zoom: 67%;" />
-
-2. 左侧【新建数据库】，数据库名称填写：`dvwa`，排序规则选 `utf8mb4_general_ci`，创建。
-
-   <img src="./images/image-20261202213508936.png" alt="image-20261202213508936" style="zoom: 67%;" />
-
-
-
-### 方案二：新建 dvwa 专用数据库用户（推荐，下面附带 SQL 建库教程）
+#### 方案二：新建 dvwa 专用数据库用户（推荐，下面附带 SQL 建库教程）
 
 > 适用场景：不想直接用 root 账号连接 DVWA，单独新建 dvwa 专用数据库账号（更规范，新版 DVWA 默认配置里自带 dvwa 用户）
 
 #### 操作步骤
 
 1. XAMPP 控制面板，启动 MySQL，打开 XAMPP Shell
-2. 登录 MySQL（我们刚刚已经把 root 密码设置为`111`）
+2. 登录 MySQL（若 root 设过密码，用 `mysql -u root -p` 回车后输密码）
 
 ```
 mysql -u root
@@ -146,6 +138,20 @@ $_DVWA[ 'db_port' ]     = getenv('DB_PORT') ?: '3306';
 - 字符集设置 utf8mb4：支持完整中文、emoji，避免乱码
 
 1. 权限说明：`dvwa.*` 代表**dvwa 这个数据库里面所有表**，不是全部数据库
+
+   
+
+   ## 四、创建 dvwa 数据库
+
+   1. XAMPP 控制面板，点 MySQL 旁边的 `Admin`，会自动打开 phpMyAdmin
+
+      <img src="./images/image-20261202213449363.png" alt="image-20261202213449363" style="zoom: 67%;" />
+
+   2. 左侧【新建数据库】，数据库名称填写：`dvwa`，排序规则选 `utf8mb4_general_ci`，创建。
+
+      <img src="./images/image-20261202213508936.png" alt="image-20261202213508936" style="zoom: 67%;" />
+
+   
 
 ## 五、访问 DVWA 初始化页面
 
