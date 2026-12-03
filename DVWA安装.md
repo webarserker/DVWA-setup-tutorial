@@ -20,19 +20,19 @@
 
 官网：https://www.apachefriends.org 下载Windows版，正常安装，一路下一步。 安装完成打开XAMPP，启动两个服务：
 
-<img src="C:\Users\Administrator\AppData\Roaming\Typora\typora-user-images\image-20261202205638454.png" alt="image-20261202205638454" style="zoom: 33%;" />
+<img src="./images/image-20261202205638454.png" alt="image-20261202205638454" style="zoom: 33%;" />
 
-<img src="C:\Users\Administrator\AppData\Roaming\Typora\typora-user-images\image-20261202210749558.png" alt="image-20261202210749558" style="zoom: 67%;" />
+<img src="./images/image-20261202210749558.png" alt="image-20261202210749558" style="zoom: 67%;" />
 
-<img src="C:\Users\Administrator\AppData\Roaming\Typora\typora-user-images\image-20261202210757507.png" alt="image-20261202210757507" style="zoom: 67%;" />
+<img src="./images/image-20261202210757507.png" alt="image-20261202210757507" style="zoom: 67%;" />
 
-<img src="C:\Users\Administrator\AppData\Roaming\Typora\typora-user-images\image-20261202211130557.png" alt="image-20261202211130557" style="zoom:67%;" />
+<img src="./images/image-20261202211130557.png" alt="image-20261202211130557" style="zoom:67%;" />
 
-![image-20261202211137486](C:\Users\Administrator\AppData\Roaming\Typora\typora-user-images\image-20261202211137486.png)
+![image-20261202211137486](./images/image-20261202211137486.png)
 
-<img src="C:\Users\Administrator\AppData\Roaming\Typora\typora-user-images\image-20261202211252725.png" alt="image-20261202211252725" style="zoom:67%;" />
+<img src="./images/image-20261202211252725.png" alt="image-20261202211252725" style="zoom:67%;" />
 
-- <img src="C:\Users\Administrator\AppData\Roaming\Typora\typora-user-images\image-20261202211347788.png" alt="image-20261202211347788" style="zoom: 50%;" />
+- <img src="./images/image-20261202211347788.png" alt="image-20261202211347788" style="zoom: 50%;" />
 - Apache
 - MySQL 端口默认 80、3306，看端口：Apache 默认 80，MySQL 默认 3306；如果 80 被占用，可以在 Apache 的 config 里修改 httpd.conf 改端口
 
@@ -43,11 +43,11 @@
    2. GitHub 打不开：找国内镜像包下载
 2. 解压，把整个 DVWA 文件夹放到 XAMPP 的网站根目录： `C:\xampp\htdocs\DVWA`
 
-<img src="C:\Users\Administrator\AppData\Roaming\Typora\typora-user-images\image-20261202211919153.png" alt="image-20261202211919153" style="zoom: 50%;" />
+<img src="./images/image-20261202211919153.png" alt="image-20261202211919153" style="zoom: 50%;" />
 
 <img src="C:\Users\Administrator\AppData\Roaming\Typora\typora-user-images\image-20261202211944810.png" alt="image-20261202211944810" style="zoom:50%;" />
 
-<img src="C:\Users\Administrator\AppData\Roaming\Typora\typora-user-images\image-20261202211949767.png" alt="image-20261202211949767" style="zoom:50%;" />
+<img src="./images/image-20261202211949767.png" alt="image-20261202211949767" style="zoom:50%;" />
 
 > 注意：不要多层嵌套，不能是 `htdocs\DVWA\DVWA`
 
@@ -61,11 +61,11 @@
 
 3. 用记事本 / Notepad++ 打开 `config.inc.php`
 
-   <img src="C:\Users\Administrator\AppData\Roaming\Typora\typora-user-images\image-20261202213226447.png" alt="image-20261202213226447" style="zoom: 50%;" />
+   <img src="./images/image-20261202213226447.png" alt="image-20261202213226447" style="zoom: 50%;" />
 
 找到下面这一段，修改数据库信息：
 
-![image-20261202221937219](C:\Users\Administrator\AppData\Roaming\Typora\typora-user-images\image-20261202221937219.png)
+![image-20261202221937219](./images/\image-20261202221937219.png)
 
 ```
 $_DVWA[ 'db_server' ]   = getenv('DB_SERVER') ?: '127.0.0.1';
@@ -81,11 +81,11 @@ $_DVWA[ 'db_port' ]     = getenv('DB_PORT') ?: '3306';
 
 1. XAMPP 控制面板，点 MySQL 旁边的 `Admin`，会自动打开 phpMyAdmin
 
-   <img src="C:\Users\Administrator\AppData\Roaming\Typora\typora-user-images\image-20261202213449363.png" alt="image-20261202213449363" style="zoom: 67%;" />
+   <img src="./images/image-20261202213449363.png" alt="image-20261202213449363" style="zoom: 67%;" />
 
 2. 左侧【新建数据库】，数据库名称填写：`dvwa`，排序规则选 `utf8mb4_general_ci`，创建。
 
-   <img src="C:\Users\Administrator\AppData\Roaming\Typora\typora-user-images\image-20261202213508936.png" alt="image-20261202213508936" style="zoom: 67%;" />
+   <img src="./images/image-20261202213508936.png" alt="image-20261202213508936" style="zoom: 67%;" />
 
 
 
@@ -154,23 +154,23 @@ $_DVWA[ 'db_port' ]     = getenv('DB_PORT') ?: '3306';
 http://127.0.0.1/DVWA
 ```
 
-<img src="C:\Users\Administrator\AppData\Roaming\Typora\typora-user-images\image-20261202213736254.png" alt="image-20261202213736254" style="zoom:50%;" />
+<img src="./images/image-20261202213736254.png" alt="image-20261202213736254" style="zoom:50%;" />
 
 ## 六、登录 DVWA
 
 默认账号：`admin` 默认密码：`password` 登录后左侧菜单 `DVWA Security`，切换安全等级：Low / Medium / High / Impossible 我们练习 Brute Force 暴力破解，优先 Low 级别。
 
-<img src="C:\Users\Administrator\AppData\Roaming\Typora\typora-user-images\image-20261202214155431.png" alt="image-20261202214155431" style="zoom:50%;" />
+<img src="./images/image-20261202214155431.png" alt="image-20261202214155431" style="zoom:50%;" />
 
-<img src="C:\Users\Administrator\AppData\Roaming\Typora\typora-user-images\image-20261202214206036.png" alt="image-20261202214206036" style="zoom:50%;" />
+<img src="./images/image-20261202214206036.png" alt="image-20261202214206036" style="zoom:50%;" />
 
-<img src="C:\Users\Administrator\AppData\Roaming\Typora\typora-user-images\image-20261202214211968.png" alt="image-20261202214211968" style="zoom:50%;" />
+<img src="./images/image-20261202214211968.png" alt="image-20261202214211968" style="zoom:50%;" />
 
-<img src="C:\Users\Administrator\AppData\Roaming\Typora\typora-user-images\image-20261202214217394.png" alt="image-20261202214217394" style="zoom:50%;" />
+<img src="./images/image-20261202214217394.png" alt="image-20261202214217394" style="zoom:50%;" />
 
-<img src="C:\Users\Administrator\AppData\Roaming\Typora\typora-user-images\image-20261202214226399.png" alt="image-20261202214226399" style="zoom:50%;" />
+<img src="./images/image-20261202214226399.png" alt="image-20261202214226399" style="zoom:50%;" />
 
-<img src="C:\Users\Administrator\AppData\Roaming\Typora\typora-user-images\image-20261202214240511.png" alt="image-20261202214240511" style="zoom:50%;" />
+<img src="./images/image-20261202214240511.png" alt="image-20261202214240511" style="zoom:50%;" />
 
 ## 七、XAMPP 专属高频坑点
 
